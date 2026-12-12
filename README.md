@@ -7,8 +7,8 @@ suite runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Modern-Physics-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Modern-Physics-Calculator
+- Live page: https://amerkarimhamdy.github.io/Amer-Karim-Modern-Physics/
+- Source: https://github.com/amerkarimhamdy/Amer-Karim-Modern-Physics
 
 ## The constants and formulas
 
